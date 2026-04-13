@@ -1,0 +1,83 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: #111;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+}
+
+header h1 {
+  font-size: 2.5em;
+  color: #00ff88;
+}
+
+header h2 {
+  font-size: 1.5em;
+  color: #ccc;
+}
+
+header img {
+  width: 160px;
+  border-radius: 50%;
+  border: 4px solid #00ff88;
+  transition: transform 0.3s;
+}
+
+header img:hover {
+  transform: scale(1.1);
+}
+
+section {
+  padding: 50px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  color: #00ff88;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #00ff88;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+p {
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+
+#calculadora input {
+  margin: 5px;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+}
+
+#calculadora button {
+  padding: 10px 15px;
+  background-color: #00ff88;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#calculadora button:hover {
+  background-color: #00cc66;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: #777;
+  margin-top: 40px;
+}

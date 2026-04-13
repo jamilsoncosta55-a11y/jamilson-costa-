@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Meu Portfólio</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+      color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: #111;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      color: #00ff88;
+      margin-bottom: 10px;
+    }
+
+    header h2 {
+      font-size: 1.5em;
+      color: #ccc;
+      margin-bottom: 20px;
+    }
+
+    header img {
+      width: 160px;
+      border-radius: 50%;
+      border: 4px solid #00ff88;
+      transition: transform 0.3s;
+    }
+
+    header img:hover {
+      transform: scale(1.1);
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #00ff88;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #00ff88;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    p, li {
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li::before {
+      content: "✔ ";
+      color: #00ff88;
+    }
+
+    .projeto {
+      background: #1f1f1f;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+
+    .projeto:hover {
+      transform: translateY(-5px);
+    }
+
+    .btn-repo {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #00ff88;
+      color: #111;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .btn-repo:hover {
+      background: #00cc66;
+      color: #fff;
+      transform: scale(1.05);
+    }
+
+    #calculadora input {
+      margin: 5px;
+      padding: 10px;
+      border-radius: 5px;
+      border: none;
+      outline: none;
+    }
+
+    #calculadora button {
+      padding: 10px 15px;
+      background-color: #00ff88;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    #calculadora button:hover {
+      background-color: #00cc66;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: #777;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Meu Portfólio</h1>
+    <h2> Jamilson Da Costa Barnabé</h2>
+    <img src="jamilson.jpeg" alt="Minha Foto">
+  </header>
+
+  <section>
+    <h2>Sobre mim</h2>
+    <p>Olá, meu nome é Jamilson e estou dando os primeiros passos na área de tecnologia e desenvolvimento web. Sempre tive curiosidade em entender como os sites e sistemas funcionam, e foi essa vontade de aprender que me levou a iniciar minha jornada na programação.
+
+Estou construindo este portfólio como parte do meu aprendizado, reunindo projetos que demonstram meu progresso e dedicação. Cada código escrito e cada funcionalidade criada representam não apenas exercícios práticos, mas também conquistas pessoais que mostram minha evolução.
+
+Meu objetivo é crescer como desenvolvedor, adquirir experiência com diferentes tecnologias e estar preparado para contribuir com soluções criativas e eficientes no futuro. Este espaço é a vitrine do meu esforço e da minha determinação em seguir carreira na área de tecnologia.</p>
+  </section>
+
+  <section>
+    <h2>Meus Hobbies</h2>
+    <ul>
+      <li>Música</li>
+      <li>Esportes</li>
+      <li>Leitura</li>
+      <li>Viagens</li>
+    </ul>
+  </section>
+
+  <section>
+  <h2>Calculadora</h2>
+  <div id="calculadora">
+    <input type="number" id="num1" placeholder="Número 1">
+    <input type="number" id="num2" placeholder="Número 2">
+    <br><br>
+    <button onclick="somar()">Somar</button>
+    <button onclick="subtrair()">Subtrair</button>
+    <button onclick="multiplicar()">Multiplicar</button>
+    <button onclick="dividir()">Dividir</button>
+    <p id="resultado"></p>
+  </div>
+</section>
+
+<script>
+  function somar() {
+    const n1 = parseFloat(document.getElementById('num1').value);
+    const n2 = parseFloat(document.getElementById('num2').value);
+    document.getElementById('resultado').innerText = "Resultado: " + (n1 + n2);
+  }
+
+  function subtrair() {
+    const n1 = parseFloat(document.getElementById('num1').value);
+    const n2 = parseFloat(document.getElementById('num2').value);
+    document.getElementById('resultado').innerText = "Resultado: " + (n1 - n2);
+  }
+
+  function multiplicar() {
+    const n1 = parseFloat(document.getElementById('num1').value);
+    const n2 = parseFloat(document.getElementById('num2').value);
+    document.getElementById('resultado').innerText = "Resultado: " + (n1 * n2);
+  }
+
+  function dividir() {
+    const n1 = parseFloat(document.getElementById('num1').value);
+    const n2 = parseFloat(document.getElementById('num2').value);
+    if (n2 !== 0) {
+      document.getElementById('resultado').innerText = "Resultado: " + (n1 / n2);
+    } else {
+      document.getElementById('resultado').innerText = "Não é possível dividir por zero.";
+    }
+  }
+</script>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>Meus Projetos</h2>
+    <div class="projeto">
+      <h3>Projeto 01 - Calculadora</h3>
+      <p>Uma calculadora simples feita com HTML, CSS e JavaScript.</p>
+      <p>Link para o código:</p>
+      <a class="btn-repo" href="https://github.com/jamilsoncosta55-a11y/Jamilson-portif-lio/tree/7ce4d1f6df2f7f63bbb4b4336c02be8423523f81/pasta1" target="_blank">Acessar Github</a>
+    </div>
+
+    
+    </div>
+  </section>
+
+  <footer>
+    <p>Desenvolvido por Jamilson Da Costa Barnabé © 2026</p>
+  </footer>
+
+  <script>
+    function somar() {
+      const n1 = parseFloat(document.getElementById('num1').value);
+      const n2 = parseFloat(document.getElementById('num2').value);
+      if (!isNaN(n1) && !isNaN(n2)) {
+        document.getElementById('resultado').innerText = "Resultado: " + (n1 + n2);
+      } else {
+        document.getElementById('resultado').innerText = "Por favor, insira dois números.";
+      }
+    }
+  </script>
+</body>
+</html>
